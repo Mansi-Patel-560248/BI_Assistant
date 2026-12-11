@@ -1,0 +1,13 @@
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/raw/
+models/
+database_copy/
+*.gguf
+lora_adapter/
+.DS_Store
+Thumbs.db
