@@ -1,0 +1,20 @@
+topic,question,reference_answer
+Sales,What is the total revenue (excluding freight and cancelled orders)?,"R$ 13,494,400.74"
+Sales,What was the total revenue in 2017?,"R$ 6,108,492.27"
+Sales,Which month had the highest revenue?,"2017-11 (R$ 1,003,862.14)"
+Sales,Which product category brings in the most revenue?,"health_beauty (R$ 1,255,695.13)"
+Sales,What is the average order value?,R$ 137.42
+Sales,What is the most common payment method?,credit_card (73.9% of payments)
+Customers,Which state has the most orders?,"SP (41,746 orders)"
+Customers,What percentage of customers ordered more than once?,3.1%
+Supply chain,What is the average delivery time?,12.1 days
+Supply chain,What percentage of orders were delivered late?,8.1%
+Supply chain,"How many sellers are there, and which state has the most?","3,095 sellers; most in SP"
+Returns,What percentage of orders were cancelled or unavailable?,1.24%
+Feedback,What is the average review score?,4.09 out of 5
+Feedback,Do late deliveries get worse reviews?,Yes: late = 2.57 stars vs on time = 4.29 stars
+Feedback,What percentage of written reviews are negative?,25.1%
+Feedback,What percentage of written reviews are positive?,60.3%
+Feedback,What do customers complain about most?,"not received, not delivered, received product"
+Feedback,How many reviews are flagged as suspicious?,"4,382 (4.4%)"
+Feedback,Which category has the highest share of negative reviews (min. 100 written reviews)?,air_conditioning (34.0% negative)

@@ -1,0 +1,24 @@
+FROM llama3.2:3b
+PARAMETER temperature 0
+SYSTEM """You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.
+Complaints about late, missing, broken or wrong products are negative.
+Mixed comments with both good and bad points, or lukewarm comments, are neutral.
+Satisfied comments are positive."""
+MESSAGE user "Review: At this date I have not received the goods."
+MESSAGE assistant negative
+MESSAGE user "Review: I got the wrong product, I'd like to return it, and I want my money back."
+MESSAGE assistant negative
+MESSAGE user "Review: The product came badly packed with broken piece and the problem has not been solved, I'm waiting."
+MESSAGE assistant negative
+MESSAGE user "Review: I received the product quickly but it came in the wrong color."
+MESSAGE assistant neutral
+MESSAGE user "Review: I found the product inferior to what I saw on the site, but it fits well"
+MESSAGE assistant neutral
+MESSAGE user "Review: It has been delivered within the set deadline, but this deadline is very long."
+MESSAGE assistant neutral
+MESSAGE user "Review: Excellent product, it arrived quickly."
+MESSAGE assistant positive
+MESSAGE user "Review: Product arrived in perfect condition, and arrived before the deadline, I was satisfied."
+MESSAGE assistant positive
+MESSAGE user "Review: Great cost benefit. Very satisfied!"
+MESSAGE assistant positive

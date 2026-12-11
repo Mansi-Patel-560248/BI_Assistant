@@ -1,0 +1,1502 @@
+[
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I loved the product, it came well before the deadline, I recommend.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "The leaves of the plant of great quality and the stem also perfect. Excellent product. Well packed and arrived well before the deadline. Buy super recommended!",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I would like to receive my product because it is already going beyond the delivery period.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "The tent came with holes in the seam. I gave a star because it didn't send if it didn't give any",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "The cabin is well ventilated, very easy to notice and beautiful I definitely recommend.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I've been a customer for many years, it's a serious company that has a commitment to its customers, so I recommend it.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I thought it was the same in the picture but it's not just beauty",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I didn't get the groceries.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Clock came damaged and is not original",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I bought two cartridges with the same seller and only got one. I know it can be delivered separately. But I can't trace the other product that didn't arrive, because it turns out that the entire purchase was delivered.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I really like shopping at the Lannister logs, they deliver fast, I recommend.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I bought the product through Lannister.com on 02/03/2018, but the one until this date did not receive the product.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Caixa was crushed difficulty pasagening post i Use.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Receibinum email, it stated that there was a problem in transporting my order, but when I asked for clarification, they simply ignored it.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "The purchase was cancelled because there was no stock of the product. There was a change in the values on the credit card. Everything was resolved by email but they could provide a contact phone.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I like the product and I recommend it great!",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Deliver well before the deadline, product well packed and much better than I expected. I recommend it.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I really liked it. I thought it was very good for the price I paid. I was very happy.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I got it no more. It's not working.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I had to pick it up from the post office.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Delivery on schedule. I like it very much, I'm well done.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "It was bought 02 nozzle beak and only arrived 01, it is still missing to deliver another 01 nozzle of the purchase carried out",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I'm very pleased!",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "The store delivered the product before the deadline all certain thanks",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "very good product cost and benefit.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "The order contains the green color and was delivered in the blue color. It was for Christmas decoration.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "the product arrived before the deadline and as it was in the advertisement.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "You're here before the deadline, super recommend.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Product with the wrong color, I came into contact with the store that told me what product will be exchanged. I'm waiting for postage stamp.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "The delivery was fast and the product was correct and within the expiry date.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "The store sold a counterfeit product. I have already made the request for return of the product, but it has been 3 days and I did not receive the email from the Lannisters to follow with the return process, as directed.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "For the price, the kit should be much better.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "They didn't send the product and no one gave me any proof, no prediction, and on the stark website it was listed as sent.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "The product was delivered within the deadline, but there was a missing item. I immediately contacted the Lannister who told me to get in touch with you and return me. But so far nothing!",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I love shopping in this store super recommend",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I need you to solve my problem of changing the product.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "The delivery was quick, but the color came wrong. Instead of black, they delivered a white portrait door. I did not request the exchange because it was for a gift and would not give time.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Product arrived with raped packaging, torn and the product was used, with installation marks. More than 20 days and did not exchange. Returning the product. No compromise with the customer.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I bought 2 swords of the blue 60 cm bright minicraft. I received only 1 (one) and 45 cm. I want to receive the two swords acquired and in the size that were sold and paid.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Much delay for delivery, outside of the deadline that was discriminated in the act of purchase, I went to track the request and records how delivered at 23:15 of day 11/05, I have received nothing so far! Commercial end hor.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I bought a ps3 game and was delivered another totally different than what I bought.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I have not yet received this product",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Product correct, delivered within the deadline and very well packed !!",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "product delivered completely different from purchased",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Product",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I bought 2 identical products with individual freight, arrived only 1 with the note saying that they are 2. In the mail they said that it is not a problem with them and yes c/the store. I sent message and they have not answered yet.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Delivered before the deadline, only the color did not meet expectations, but the product has already been returned... waiting for my exchange....",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Very good purchase with VCS my mistress is impolite",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Note, the acrylic box of the product has been broken, I give to the gentlemen who pack the products in more plastic bubble or Paper, so as not to affect the product during the passage through the mail",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "very nice, delivery on time and with quality.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I received 01 a.m. on 19/02 with the NF reporting that I had 02 units. I sent a complaint to the Lannister, it was very unpleasant. On the 20th I received the rest, I took a scare for lack of information.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "normal blackout curtain.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "A delay of the mail but of serto.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I didn't like it. The product doesn't look like the one in the picture.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Delivery before the deadline and product according to the ad. I recommend.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "The product has arrived on time and well packed",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "On the top of the ocmpra it was written that it was 30 boxes for 9,90 and came only 1 and still charges me the freight of twice the product I want to return.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I bought a skateboard from the store and the delivery was scheduled for 05/01/18 until this date I did not receive.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I bought 2 cartridges thinking they were from the same supplier. Finally I paid 2 unnecessary shipments because 2 cartridges were shipped separately on different dates. I did not like it.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I opened the packaging (cx cardboard) and hoped that a delicate product like this would not come wrapped in a coarse paper, (type of shoe wrap). The screen came with risks ...",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Great stores,I'd tell other customers,I'm satisfied with the product,and the store is happy",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "The product sent came with the crushed box, the torn board and the already featured chips.The game I received was not of the same quality and did not match the one of the photo on the site.It was not of the same edition.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "To this day my product is nothing",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I made the purchase of two black ink cartridges and, despite the correct delivery, in the correct time, it was not accompanied by tax note either was sent to me by email. I will try again contact.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I received the product excellent conditions, before the deadline, but there was divergence in color. I did not request the exchange to avoid disturbances and delay having the product.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "It came to the source and four emitters but the transmitter didn't come",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Totally wrong order, I didn't take it in the post office, I went wrong the product I had to go to the post office, and I had already paid for the freight (Total cancellation)",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I ordered 2 carts from the same store More I received only one with the note of two carts I am waiting for the other product",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I bought a carpet with the name \"Pvc Rubber G Flash Carpet TVolkswagen Voyage 2010\", and when receiving the product the same is not compatible with the vehicle, I checked the note and the name this, Universal Carpet pvc",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "On the quality and efficiency of the product at the moment I can not comment, seen without forecast for use. I simply bought house is necessary.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Extremely small and light product, but that had a very expensive freight and each unit was sent in a separate package (to justify the freight, perhaps)",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Although I haven't had my problem solved, in relation to the tax bill, which hasn't been counting the value of the freight paid, I'm out of a solution so far...",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Top quality backpack..unfortunately that old problem... I pay the freight and still have to pick up my parcels in the mail... generating more costs..",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I bought 2 products, only arrived 1. I think I should give as delivered when the two arrive. Okay. The supplement Dhea 50ml arrived, plus the creatine Black skull 300g not yet arrived.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I sent two emails questioning pq I received only one product of the 3 I acquired. I'm waiting for return.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Fast delivery and packaged product perfectly not to be damaged.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I bought two matching backpacks, one green and one red, and only the green backpack was delivered. I request immediate shipment of the red backpack. Thank you.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I bought 2 items from the same product and had to pay 2 freights... I think it's a mess, and also came 1 product and the other one hasn't yet",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "It's taking a long time.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Although they reported that there was a delivery problem, it was delivered quickly.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "quick delivery.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "The only problem is that the scissors came without sharpening, chews the customer's hair.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Product partially delivered, only one black light was delivered, the other light was not sent to the present moment.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I found the good product just the refil a little weak.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "The watch is good but the bracelet and rotten I used one day and rotted it she had to buy a new bracelet had to be of cilicone sneezing",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "the bracelet came in the wrong size, I bought g and came m. on the day I engram tried contact to request exchange and so far nothing. I await return.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Makes it easy for those who don't want to spend it just with their hair damaged.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I bought two backpacks, got only one, Christmas is coming and so far nothing!",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "He didn't come to my house and came missing sin I'm waiting for you to come into account with me if I don't go to procon",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "the store cancelled the purchase for not having the product in stock",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "bad finished product, leaves much to be desired, bad fabric quality",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I just don't give stars to stark anymore, because once I bought a product that I then regretted and they didn't exchange for me until hj the product is closed sealed.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Scratched product!",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Super recommend the store has reached beyond the expected deadline very good",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "One of the products hasn't been delivered, I'm waiting.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "the store has to open the packaging of the product before sending, and this was not done, the skirt of the mattress came shattering.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "The product arrived on time and in perfect condition. But I found the product with a lower quality than I expected. Product comes with tax and manual note, it is original, but it is weak.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "The delivery arrived within the deadline however with a certain delay, because when the delivery was made by the American store the product arrived well before the scheduled date, I believe that in the way that this site is",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Product as I expected",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I wasn't warned of anything!!",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "They're all congratulations.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "late product.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "You sent the wrong little cape and over the cut film, I don't recommend anyone buy it.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I can tell you this is the second time I've bought for the stark first time they delivered before the deadline and all right now I bought two lights they delivered only one.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "A responsible and attentive company with its oline customers.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "It's too beautiful a product, it's worth it.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I made the request for two units, but I only received one unit. I don't know if the products were shipped separately, but so far I haven't received one of the units.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "After waiting another 15 days, finally comes order, I bought a product with the quantity of 1,000 ml, I received one with 300 ml.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I can't assess, because I still can't feel the effects of whey.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I bought a scale but it was ruined, I changed the batteries and it still doesn't work, I made the return request on the same day, and so far neither the website nor the store has returned me with a position.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Product arrived before deadline,good material",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "The key door is beautiful and well finished.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I didn't get the product or email informing the situation.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "It came before the deadline, the product is beautiful.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Congratulations!!!!",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Partial delivery. Not getting to Base of Drink comfort.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I recommend that despite the delay, I bought 3 products in this Tax Notice and only two were delivered...",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I liked it and gave it up quickly.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I had to go get it.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Excellent product and excellent quality. I love it.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I was not satisfied with the product material",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "From three watches, I only got two and I want to know why!",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "The delivery of the support was great, very fast, sorry that the TV has not yet been delivered and I have nothing to do with the support without the TV. I hope that in the next purchases they will deliver everything together",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I found the delivery time a little late... however, I suppose the trucker strike must have affected somehow...",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "good for the child. But it came with the glass loose and the pointer a little soft. but I managed to adjust correctly and it's ok!",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Product with good price, every purchase process was excellent.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Regularly I sent the product back carpet came wrong me, I placed it as PAC only they didn't pass me the post code I had to pay 18 real to send now I'm waiting for the correct one.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I didn't understand pq until now I didn't get the product",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "The product arrived in the maximum delivery time, but came in perfect condition",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "My husband loved the watch, he had a problem with the first attempt at delivery, and the targaryen store solved it. 👏👏👏👏👏👏👏👏👏👏👏",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I just got the curtain, not the shelves yet.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I bought two units of the curtain and only one unit was delivered on 26/01/18.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "The delivery time could be shorter.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "the product shown in the image said to be in a way, with the retracted coupling that would be compatible with my exchange, PRISMA 1.4LT 2013, actually came knob with internal pin coming out to the edge.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Reliable seller",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "But you agreed to the announcement.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I wasn't told what product would come disassembled.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Product and partner review. Product arrived before the deadline, working and with all accessories. However, the package was damaged during transport. The box arrived with faults.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I think the products should have the measurements, I found the thermal bag of Corinthians too small. I would like to buy wine cooler and I don't buy because it has no measurements.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "The product doesn't work at all, it's a fraud, and because I'm on a trusted website, I swear I can trust the product.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "the product is good delivery is fast; but freight is very expensive.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Product with lower quality than I imagined, and high value.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "The product is not the same as the photo and the delivery was not made as combined, I have to withdraw at an agency.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "It could improve the delivery time for the holy spirit...",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "The store is great. The product has arrived even before planned and well conditioned.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I practice vertical inline skates. I have always been a fan of the brand. The product is robust with excellent finish and modern design and Beautiful. Ps: I have received fully configured ready for use..",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "In the ad I said that buying the product would earn a toast. I bought 2 products, but I didn't get any toast.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "First they set a date and then they didn't meet after they said they had trouble delivering when we received at least 50 orders a day.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I received the product I ordered. I did not serve pq requested by the wrong measures provided on the site. I asked for exchange for minor number. I did not pay attention. I asked for cancellation. If it is not possible I get prejudice.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I received an email saying that it would not be possible to deliver the product because there was no stock of the same. I am waiting the credit to buy in another store",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "The product arrived before the deadline, but came with slightly lower right foot back, which makes it discreetly \"climbing\". However, I recommend the store for keeping me always informed.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "The product arrived within the stipulated deadline but came with some scratches.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "product arrived very well packed and delivery was fast",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Very good, everything went as agreed.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I think they should send for sedex instead of pac.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I made the purchase by table and thanks God gave everything certain I am very grateful you can trust.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "All on top....thank you.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Only one of the products I bought was delivered, and there's one more to be delivered and the code to track says it's already closed.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "The blanket's not here.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "It has been a long time since the deadline and I have not yet received the product.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "very good and fast delivery",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I think the delivery could be faster.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "The tracking says it was delivered, but I didn't get anything.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I made two requests for a hose for the water intake and one for the exit, but the two for the exit needed to be resolved.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "FOR A LITTLE TIME!!!!!!! TALK IN THE RECREATION!!!! I made the request a month ago and so far nothing",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I paid extra because I wanted to give my son a present, a boy.. When they delivered there it was in the golden color that on the day I bought it was +or - R$100.00 cheaper and it wasn't the color I chose.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Beautiful product!! I will be very helpful.. easy purchase, good price, deliver well before the final deadline which is already a wonderful feature of the Lannisters.... Congratulations only.. congratulations.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "The watch really exceeds expectations. Beautiful and super resistant design. For those who really like watches is a wonderful example.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I got the product, but the nano is missing.. a fundamental part for the mouse to work.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I've already sent several emails complaining about the delivery, and no one answers me!",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I had to buy a cable that didn't come with the adapter, incomplete adapter for use.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "You can buy it, it's reliable.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Deliver well before the date!!",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Don't answer email, until today I didn't get the product and I don't want my money back",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I want my product soon, why this delay!",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Excellent quality products. They help too much in day-to-day hairstyles!",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Massed - this happened with the wallet I need and this time not enough for me to ask for exchange; the belt came loose in box and tied by tape. I fear to buy in this way if there is no care..",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I don't have anything to say to you, I didn't get the item I bought.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Very good",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Okay, very nice.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Happy with the service and speed thanks",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Bad product! Those that are sold in the shops of 1.99 may be more satisfying! And still came a broken, even being well packed, i.e. you can think that it has already been stored broken",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Good product, the color's pretty flashy.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Huge and comfortable product.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "The only protection was its own box of the product, which came all crushed. And because it is a collectible product, the box is of great importance. They should put at least inside another box.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I really like to buy in the Americas commitment and seriousness with your customers, congratulations",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I recommend the product store delivered quickly.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "The pots are pretty the same color as the photo though I found small but it looks good",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "It took more than 15 days to deliver and yet it only delivered one of the products I made.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I bought a pillow for the baby shower I paid 100 now comes a tax bill of 75 real I want to know who will give me my money because with American you don't know where to claim store trash",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Good morning, I don't know if it was the post office that was late, but the product took too long to arrive.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "It took a while, but it's here.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Very good is shop",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I just didn't like it, because I got an email saying the purchase had a problem, I've been trying to solve it by email and no one answered it, but the purchase came in days later.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "It's not the first time I've ever bought it is delivered before the very good deadline.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I bought the product 20/07/2018 the delivery until 01/08/2018 nor satisfaction .",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I received the product before the expected date, the best product.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Delivery received well before the deadline set",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Until hj 17/12 the product has not yet been delivered was p to be delivered on the 15th but so far nothing, was my first purchase both at stark, as in the store partner targaryen.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Excellent, I got a day before the deadline and very easy to track the delivery.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "One of the tires didn't align the bandage is out of center I can only use it as a steppe",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "The only problem is I had to pick up the product from the post office.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I look forward to receiving the product",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "despite the strike, congratulations for professionalism",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "The product is of excellent quality no longer meets my need, because it does not fit the identity card.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Like the other purchases, I didn't have any problems.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Actually, I didn't expect it so fast, it overcame my perspective.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "The products are good",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "The product does not appear the same from the photo , came MOLHADO and with the smell very strong . I would not buy again and much less indicate",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Took a long time to deliver.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "The store delivered in due course, but I confess I expected more of the product.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Fast delivery.Recommendation",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Power cable came cm defective",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I bought a Casio watch and came scratched! Yes, scratched! I was very sad, because besides having paid expensive the product came damaged. And another, I paid 68,00 of freight! An absurd that. Never again!",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "The delivery was super fast, thank you.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "very correct, but my choice for the product was wrong",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Unfortunately I did not receive the product!!!",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Fast delivery, good product Recommend",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I received only the form of ice and the form of yellow cake. The form of sunflower cake, in pink color, was not delivered to me.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I did not receive this product despite informing that the delivery was made. What I received was another request regarding the wifi keyboard that in the order claims not to have been delivered yet.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "the product does not fit with the image, and the description. leaving much to be desired. worth it? CONCERTITY NOT",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "was delivered long before the deadline and very good product",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Good product, good delivery, all right, I recommend it.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I enjoyed the service but I received only one of the two purchased units waiting for solution of the problem due",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I bought dermacol, in the photo of the product appears 1 mini bisnaga, the q gives you to understand what a sample of the product is. I received a base s/label or specification, inside a round container and is not Dermacol",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I'm very pleased with my purchase, the towels are beautiful and quality!",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I found the material very weak... I needed to captivate more!",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I bought a game with 4 tires and only sent two. I'm waiting for the call I opened in the Lannister to solve the problem.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "It was really nice buying with you guys.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Perfect, delivery before the deadline, I recommend.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "The watch box I bought disintegrated into my hand by opening it.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "It came before the deadline.It shows confidence in the seller",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Reliable site",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Product equal to photo and of good quality. I recommend",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Received in due time, but the outer part of the box presents a large crushed, as if it had fallen out of quina. I will do a c/ electrician service and install the watch. Then I will see if it's OK itself.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "It's too thin.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "The grass is missing.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "The product never called or lit anything. It spent a good time loading but nothing happened.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Very satisfied, the product is beautiful. I recommend it!",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Product arrived within the deadline, and the product was faithful to advertising and expectation.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Very good, product arrived correctly, arrived even before the deadline!",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "product arrived on time and in perfect conditions. very practical and light",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I bought a 730th watch and I paid 25 freight and the store sent it by CORREO AND STILL on the way to the PAC.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I didn't like the product. Towels are very thin, don't wipe!!! Unfortunately I'll think if it's worth buying over the internet without handling the product, especially towels.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Fast delivery and excellent product",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Putting the cover against the light, I see it has a part without the paint, I don't know if it's just aesthetic or if it'll let water pass",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Delivery time within the deadline, but very long. It would give more stars if delivery were faster.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I liked it so perfect.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "It's come before the scheduled date. I love it!!!",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I just didn't get the product!!!",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "You're late for delivery.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Minutes after making the purchase through the site I realized that I had bought the wrong product. I tried to cancel through the site, phone, e-mail. Unfortunately I did not get an answer and could not cancel c",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "The delivery was scheduled for 29/08 and until 31/08 I'm not there, but I think next week I'll be on hold and then I'll evaluate more.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "A coalition of shit no one's satisfaction and solution to the problems TOTAL DISCOUNT",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I didn't get the posts, just the wallpaper.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "The product came on time, it's a pretty doll.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I have doubts whether the problem is with the supplier or with the delivery company, because in the operation of the beauty purchase, as well as the delivery time (via mail) everything is delayed.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I bought the product and the delivery was scheduled until day 12/03 until the moment the product did not arrive and I did not even return from the store to give some explanation",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "It came before the deadline, and the correct product of excellent quality.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "You need to have this evaluation in all products q if you buy pq I still have purchases to receive",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "product does not work",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Wipe the purchase of 4 sets of satin sheets, and I only received 2 games!! I wait for contact. The games in red and copper!! Urgent because they are to present a friend on wedding date!",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Please send it back because I took a while to search the post office there the post Office sent it back to the agency of origin",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Only 2 of the 3 items I asked for came.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I don't recommend this product. It's just bad or it came with defect. It's very fragile and the sound is very low. I don't like it.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I thought it was very thin. Different from the picture. He left it to him. If he knew he would send a seamstress to do. It would come out better and more in mind. The manufacturer should not save on the filling.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I love to buy at the Lannister I just need a card for dacilita but",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "The curtain is not the print of the photo they disclose on the site, emo fabric of the barred is also more common than it shows in the photo of the site. I hoped it would be of better quality",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Excellent I liked the product arrived before the deadline",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Products arrived with expected quality",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "The purchase was made of 6 ivory organizing boxes and 6 malancia organizing boxes. Unfortunately only 6 ivory organizing boxes were delivered!I want the products or the money back!!!",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "The lamp came broken, I'm a physiotherapist. I'm losing attention.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I asked for silver case with black background came with white background",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "The product was not delivered within the informed deadline. But the company sent me by Sedex so that it wouldn't be too long. Lucky I wasn't in a hurry of the product. My evaluation is as average",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "You're here before you're expected.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Number correct from home is 51.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "The product was delivered quickly but the packaging came all damaged loose product beating on all sides of the packaging I don't know if it was the fault of the store or the Post Office.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I'm waiting for my return because I haven't received it yet.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "more than 30 days to deliver a small product !! It's too much !",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Excellent product good, beautiful I liked very much met my expectations, I did the test to know about proof dagua, everything ok, I recommend grade thousand.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Congratulations the delivery deadline has improved considerably",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Hi I would like if until second day 19 the product does not come I will contact the Bank to you return the 2 paid installments and suspend the remaining ones.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I paid for the freight, and I had to pick up the product from the post office, and I had to pay for it.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I really liked the agility, but I didn't get the tax bill from it.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "The cover fits perfectly! But the film is not the perfect size for Xperia XA1ultra. It gets smaller for the 6\" screen, the film keeps appearing because it does not reach every extension of the screen.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Thank you... for the attention and speed.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "The product arrived quickly, however the arm of the chair's backrest was installed backwards. I had to disassemble and reposition to adjust the product correctly. There was no manual for that.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "There's no tax on the product.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "There was no tracking and the product came disassembled and it didn't have a manual!",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "No comment....",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "The product has not yet been delivered, according to the note, does not have the product available for delivery. They should pay more attention when offering the product for sale.",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Product delivered in perfect condition, very well packed and within the stipulated time! Super Indic!",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Very good product And arrived before the scheduled date .. Very good",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Ok product but very long delivery deadline. It was within the informed deadline but it was very large. I know it is the fault of the Post Office but I could have an alternative.",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Super late delivery, I need a clarification of what happened",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "correct product and in time the cd came released in the packaging because what it holds is broken does not present risks no video game to test is a present within if necessary exchange contact",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "This is the present p/child. I asked the stark by email and no reply received. I asked for information S/ DELIVERY but curiously requested was canceled without my request. Where is my money?",
+  "output": "negative"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "I'd like to have spoken to the attendant to clarify a doubt. I only gave the electronic secretary, I sent e-mail but nothing the object came and no answer had.",
+  "output": "neutral"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Buy without error good even",
+  "output": "positive"
+ },
+ {
+  "instruction": "You are a sentiment classifier for customer reviews of an online marketplace. Classify the review as negative, neutral or positive. Answer with one word only.",
+  "input": "Yes I received the product, but I did not take it out of the packaging because my house is in retirement and I do not want to get dirty. :)",
+  "output": "neutral"
+ }
+]
